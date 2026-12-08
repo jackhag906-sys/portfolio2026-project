@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Marvel:ital,wght@0,400;0,700;1,400;1,700&family=Orbitron:wght@400..900&display=swap');
+
+body{
+	 font-family: "Orbitron", sans-serif;
+	 color: blue;
+	 margin: 0;
+	 border-top: 10px solid royalblue;
+	 border-bottom: 10px solid royalblue;
+	 background-color: red;
+}
+header{
+	text-align: center;
+}
+nav{
+	text-align: center;
+}
+main{
+	max-width: 1000px;
+	margin: 20px auto;
+	padding: 10px;
+	background-color: orange;
+	border-top: 3px solid royalblue;
+	border-bottom: 3px solid royalblue;
+}
+footer{
+	text-align: center;
+}
+h1, h2{
+	 font-family: "Marvel", sans-serif;
+	 color:red ;
+}
+/* Website Links except the nav */
+
+a:link{
+	color: #b300b3;
+}
+a:visited{
+	color: #b300b3;
+}
+a:hover{
+	color: blue;
+}
+a:active{
+	color: black;
+}
+
+
+nav{
+	text-align: center;
+	background-color: purple;
+	border-top: 3px solid royalblue;
+	border-bottom: 3px solid royalblue;
+}
+nav ul{
+	list-style-type: none;
+	padding: 0;
+	margin: 8px 0;
+	background-color: orange;
+ }
+nav li{
+	display: inline;
+	padding: 10px;
+	background-color: ;
+ }
+nav a{
+	text-decoration: none;
+}
+nav a:link{
+	color: blue;
+}
+nav a:visited{
+	color: green;
+ }
+nav a:hover{
+	color: skyblue;
+ }
+nav a:active{
+	color: purple;
+ }
+
+ footer{
+ 	border-top: royalblue 3px solid;
+ 	text-align: center;
+ }
+
+ /*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+		font-size: 4em;
+ }
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+	h1{
+		font-size: 1.8em;
+}
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+	h1{
+		font-size: 1.5em;
+	}
+}
+.home-hero{
+	background-image: url(images/yllbajrami-camping-7856198.jpg);
+	background-size: cover;
+}
+.home-hero h1{
+	font-family: 'Dancing Script', cursive;
+	color: white;
+	font-size: 60px;
+	text-shadow: 2px 2px 2px black;
+	text-align: center;
+	padding: 50px 0;
+	margin: 0;
+}
+.home-photo{
+	float: right;
+	max-width: 90%;
+	height: auto;
+	margin: 10px 0 10px 20px;
+}
+canvas{
+	display: block;
+	margin: 0 auto;
+}
+
+
+.myButton{
+	background-color: red;
+	padding: auto;
+}
+.game-controls {
+    text-align: center;
+}
+/* Game button switching for mobile */
+.mobile {
+    display: none;
+}
+@media only screen and (max-width: 768px) {
+    .desktop {
+        display: none;
+    }
+    .mobile {
+        display: block;
+        touch-action: manipulation;
+    }
+}
+.logo{
+   margin: 0 auto;
+   display: block;
+   max-width: 300px;
+}
+hr.short {
+  border: none;
+  height: 4px;
+  width: 80px;
+  margin: 2em auto;
+  background: #1769aa;
+  border-radius: 2px;
+}
+.gallery .preview{
+    width: 100%;
+    height: auto;
+    border:  12px solid red;
+    border-radius: 40px;
+}
+
+.gallery .gallery-thumbnails {
+    margin: 0 auto;
+    text-align: center;
+    
+}
+
+.gallery .gallery-thumbnails img {
+    width: 100px;
+    height: 75px;
+    margin: 3px 10px 10px 0;
+    border: 5px solid green;
+    border-radius: 4px;
+}
+
+.gallery .gallery-thumbnails img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.gallery .preview img#preview {
+    padding: 1px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto !important;
+    display: block !important;
+}
+.inner-footer{
+	max-width: 1200px;
+	margin: 0 auto;
+}
+.footer1000{
+	max-width: 1000px;
+	margin: 0 auto;
+}
+.footer-icons{
+	color: orange;
+	text-align: right;
+
+}
+.footer-bottom{
+	color: purple;
+}
