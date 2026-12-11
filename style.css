@@ -47,15 +47,13 @@ a:active{
 
 nav{
 	text-align: center;
-	background-color: purple;
-	border-top: 3px solid royalblue;
-	border-bottom: 3px solid royalblue;
+	margin-top: 32px;
 }
 nav ul{
 	list-style-type: none;
 	padding: 0;
 	margin: 8px 0;
-	background-color: orange;
+	
  }
 nav li{
 	display: inline;
@@ -66,10 +64,10 @@ nav a{
 	text-decoration: none;
 }
 nav a:link{
-	color: blue;
+	color: white;
 }
 nav a:visited{
-	color: green;
+	color: white;
  }
 nav a:hover{
 	color: skyblue;
